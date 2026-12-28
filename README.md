@@ -1,6 +1,6 @@
 # 寻宝机器人（ROS 2 Jazzy + Gazebo Sim）
 
-面向 Bellator N176 寻宝机器人的 ROS 2 Jazzy + Gazebo Sim 工作空间，包含 URDF 建模、`ros2_control` 差速驱动、Gazebo 仿真环境及相关感知与控制接口。
+中国机器人大赛中旅游寻宝机器人的 ROS 2 Jazzy + Gazebo Sim 工作空间，包含 URDF 建模、`ros2_control` 差速驱动、Gazebo 仿真环境及相关感知与控制接口。
 
 ## 效果演示
 
