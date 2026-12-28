@@ -4,9 +4,9 @@ ROS 2 Jazzy + Gazebo Sim workspace for the Bellator N176 treasure-hunting robot.
 
 ## Demo
 
-[Watch the demo video](docs/demo.mp4)
+![Demo](docs/demo.gif)
 
-*Click the link above to play the demo in GitHub's built-in video player.*
+[Watch full-resolution video (MP4)](docs/demo.mp4)
 
 ## Packages
 
